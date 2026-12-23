@@ -6,7 +6,14 @@
 
 ## Download for Windows 10 and 11
 
-**Zima 1.1.13 is being tested and will be here shortly.**
+**[Download Zima 1.1.13](https://github.com/zimaofficial-web/zima-downloads/raw/main/windows/Zima_1.1.13_x64-setup.exe)** (6 MB, test version)
+
+Open the file to install it. Windows may say it doesn't know the publisher, because Zima isn't signed with a paid certificate yet: choose **More info**, then **Run anyway**.
+
+<details><summary>Check the file</summary>
+
+SHA-256: `b8609c1cdadb98939d9a57950b2bdd5663860c6fe7612a9bf116fd47f1106ecc`
+</details>
 
 Zima 1.0 is planned for 20 January 2027. [Join the waiting list](https://forms.gle/w9U9NefZxMAjWBdCA).
 
